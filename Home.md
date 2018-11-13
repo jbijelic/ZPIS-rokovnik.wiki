@@ -6,7 +6,7 @@ Filip Marenčić, fmarencic@foi.hr, 0016116502, fmarencic <br/>
 Luka Ljubičić lljubici1@foi.hr, 0016117674, lljubici1 <br/><br/>
 
 **Naziv projekta**: ZPIS-rokovnik <br/>
-**Odabrani projektni model**: Model 2 
+**Odabrani projektni model**: Model 2 <br/>
 **Tehnologije koje ćete koristiti i ciljane platfome**: Windows 10 operacijski sustav, Visual Studio 2017 razvojnu okolinu, Xamarin
 <br/><br/>
 **Opis funkcionalnosti sustava**: <br/>
