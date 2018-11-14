@@ -1,1 +1,1 @@
-Welcome to the ZPIS-rokovnik wiki!
+# Wiki stranice aplikacije ZPIS rokovnik
